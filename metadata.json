@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "DiGiKaSi: AI Advisor",
+  "description": ""
+}
